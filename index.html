@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>socconcoffin — Nexus Platform</title>
+    <style>
+        :root { --bg: #020205; --accent: #10b981; --text: #f8fafc; }
+        body { font-family: sans-serif; background-color: var(--bg); color: var(--text); margin: 0; padding: 0; text-align: center; }
+        .wrapper { max-width: 900px; margin: 50px auto; padding: 20px; }
+        h1 { color: var(--accent); font-size: 2.5rem; margin-bottom: 40px; }
+        
+        .features-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 40px; }
+        .feature-box { background: #0f172a; padding: 20px; border-radius: 10px; border: 1px solid #334155; text-align: left; }
+        .feature-box h4 { margin-top: 0; color: var(--accent); }
+        
+        .video-wrapper { position: relative; width: 100%; max-width: 800px; margin: 30px auto; padding-bottom: 56.25%; background: #000; border-radius: 10px; overflow: hidden; }
+        .video-wrapper iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+        
+        .contact-box { margin-top: 40px; padding: 30px; background: #0f172a; border-radius: 10px; border: 1px solid #334155; }
+        .btn-container { display: flex; gap: 15px; justify-content: center; margin-top: 20px; flex-wrap: wrap; }
+        .btn-green { background: #10b981; color: white; padding: 12px 30px; border-radius: 8px; text-decoration: none; font-weight: bold; }
+        .btn-blue { background: #3b82f6; color: white; padding: 12px 30px; border-radius: 8px; text-decoration: none; font-weight: bold; cursor: pointer; border: none; font-size: 1rem; }
+        
+        .legal-box { margin-top: 20px; padding: 20px; border: 1px solid #ef4444; border-radius: 10px; text-align: left; font-size: 0.9rem; }
+        .license-box { margin-top: 40px; font-size: 0.7rem; color: #64748b; text-align: left; padding: 20px; border: 1px solid #1e293b; border-radius: 10px; line-height: 1.6; }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <h1>SOCCONCOFFIN // NEXUS PLATFORM</h1>
+
+        <div class="features-grid">
+            <div class="feature-box"><h4>Nmap Port Analizi</h4><p style="font-size: 0.85rem; color: #94a3b8;">Sistemdeki açık kapıları tarayarak potansiyel giriş noktalarını belirler.</p></div>
+            <div class="feature-box"><h4>SQL Injection Modülü</h4><p style="font-size: 0.85rem; color: #94a3b8;">Veritabanı zafiyetlerini tespit ederek veri sızıntılarını önler.</p></div>
+            <div class="feature-box"><h4>Yapay Zeka Analizi</h4><p style="font-size: 0.85rem; color: #94a3b8;">Karmaşık saldırı desenlerini makine öğrenimi ile tespit eder.</p></div>
+            <div class="feature-box"><h4>WAF Duvarı Taraması</h4><p style="font-size: 0.85rem; color: #94a3b8;">Güvenlik duvarınızın direncini test ederek bypass denemelerini ölçer.</p></div>
+        </div>
+
+        <h3>Tanıtım Videosu</h3>
+        <div class="video-wrapper"><iframe src="https://www.youtube.com/embed/z5Aw__V92rk" allowfullscreen></iframe></div>
+
+        <h3>Kurulum Videosu</h3>
+        <div class="video-wrapper"><iframe src="https://www.youtube.com/embed/4bqNPcKW2w8" allowfullscreen></iframe></div>
+
+        <div class="contact-box">
+            <h3>Nasıl Satın Alabilirim?</h3>
+            <p>Lisanslar için bize ulaşın: <strong>socconcoffin@gmail.com</strong></p>
+            <div class="btn-container">
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=socconcoffin@gmail.com&su=Satın+Almak+İstiyorum&body=Merhaba,+GuardScan+Titan+lisansı+satın+almak+istiyorum.+Lütfen+ödeme+detaylarını+iletebilir+misiniz?" target="_blank" class="btn-blue">Satın Al</a>
+                
+                <button class="btn-blue" style="background:#2563eb;" onclick="copyEmail()">E-postayı Kopyala</button>
+                <a href="https://github.com/SocconCoffin99/GuardScanTitan_demo/releases/latest/download/GuardScan_Titan.Demo.zip" class="btn-green" download="GuardScanTitan_demo.zip">Demo İndir</a>
+            </div>
+        </div>
+
+        <div class="legal-box">
+            <h4 style="color:#ef4444;">Yasal Uyarı</h4>
+            <p>Bu yazılım yalnızca eğitim ve etik güvenlik testleri amacıyla hazırlanmıştır. Yetkisiz sistemlere erişim sağlamak yasalarca suçtur. Tüm sorumluluk kullanıcıya aittir.</p>
+        </div>
+
+        <div class="license-box">
+            <h4>MIT License</h4>
+            <p>Copyright (c) 2026 BY SOCCONCOFFİN</p>
+            <p>Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:</p>
+            <p>The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.</p>
+            <p>THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.</p>
+        </div>
+    </div>
+
+    <script>
+        function copyEmail() {
+            const email = "socconcoffin@gmail.com";
+            navigator.clipboard.writeText(email).then(() => {
+                alert("E-posta adresi kopyalandı: " + email);
+            });
+        }
+    </script>
+</body>
+</html>
